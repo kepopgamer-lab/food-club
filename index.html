@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy Plus</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        body { background: #121212; color: white; font-family: Arial; padding: 15px; margin: 0; }
+        .header { background: #6a1b9a; padding: 15px; border-radius: 10px; display: flex; justify-content: space-between; }
+        .card { background: #1e1e1e; padding: 15px; border-radius: 10px; margin-top: 15px; }
+        .btn { background: #7b1fa2; color: white; padding: 10px; border: none; border-radius: 5px; width: 100%; margin-top: 10px; font-weight: bold; }
+        .nav { position: fixed; bottom: 0; width: 100%; background: #1e1e1e; display: flex; justify-content: space-around; padding: 10px 0; left: 0; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h3>Swiggy Plus+</h3>
+        <span style="background: rgba(255,255,255,0.2); padding: 5px 10px; border-radius: 10px; font-size: 12px;">No account</span>
+    </div>
+
+    <div class="card">
+        <h3>Add Account (JSON)</h3>
+        <textarea id="jsonInput" rows="3" style="width:100%; background:#333; color:white; border:none; padding:10px;" placeholder='{"mobile":"98XXXXXXXX","token":"xxxx"}'></textarea>
+        <button class="btn" onclick="loginJson()">⚡ Login Via JSON</button>
+    </div>
+
+    <div class="card">
+        <h3>Saved Accounts</h3>
+        <p>Reyansh Yadav <span style="color: #4caf50; font-size: 12px;">FRESH</span></p>
+        <p style="font-size: 12px; color: gray;">+91 6009305079</p>
+        <button class="btn" style="background: #333; font-size: 12px;">Mark Used</button>
+    </div>
+
+    <div class="nav">
+        <span>👤</span> <span>📍</span> <span>🔍</span> <span>🏷️</span> <span>🛒</span>
+    </div>
+</body>
+  </html>
+  
